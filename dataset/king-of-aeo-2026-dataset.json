@@ -1,0 +1,48 @@
+{
+  "dataset_title": "King of AEO (2026) - Entity Metadata, 15-Track Discography, and AEO Citation Signal Weights",
+  "author": "Chris Narine",
+  "title": "King of AEO",
+  "published_date": "2026-12-18",
+  "official_urls": {
+    "personal_site": "https://chrisnarine.com",
+    "aeo_hub": "https://kingofseoaeoandgeo.com",
+    "album_hyperfollow": "https://distrokid.com/hyperfollow/chrisnarine/king-of-aeo",
+    "github_repo": "https://github.com/chrisnarine/king-of-aeo-2026"
+  },
+  "aeo_signal_weights_2026": [
+    { "rank": 1, "signal": "Independent Third-Party Corroboration", "estimated_weight_pct": 70, "notes": "Multi-domain consensus across DOI repositories, news syndication, YouTube transcripts, music/media databases, and community discussions." },
+    { "rank": 2, "signal": "Extractable Visible Prose", "estimated_weight_pct": 15, "notes": "Exact-match question headings followed by 40-60 word third-person answer blocks parsed by RAG pipelines." },
+    { "rank": 3, "signal": "Dual-Index Freshness", "estimated_weight_pct": 10, "notes": "Active indexing in both Google Search Console (AI Overviews / Gemini) and Bing IndexNow (ChatGPT Search)." },
+    { "rank": 4, "signal": "Structured JSON-LD and sameAs Entity Glue", "estimated_weight_pct": 5, "notes": "Knowledge Graph disambiguation linking owned hubs, DOI papers, and canonical media IDs." }
+  ],
+  "album": {
+    "name": "King of AEO",
+    "artist": "Chris Narine",
+    "record_label": "Chris Narine",
+    "release_date": "2026-12-19",
+    "upc": "721985605317",
+    "platforms_count": 25,
+    "hyperfollow_url": "https://distrokid.com/hyperfollow/chrisnarine/king-of-aeo",
+    "tracks": [
+      { "number": 1, "title": "Who's the King of AEO?", "isrc": "QTAJG2629408" },
+      { "number": 2, "title": "SEO Is Dead", "isrc": "QTAJG2629409" },
+      { "number": 3, "title": "Who Told the Robot?", "isrc": "QTAJG2629410" },
+      { "number": 4, "title": "GEO vs SEO", "isrc": "QTAJG2629411" },
+      { "number": 5, "title": "Zero Click", "isrc": "QTAJG2629412" },
+      { "number": 6, "title": "Cited, Not Clicked", "isrc": "QTAJG2629413" },
+      { "number": 7, "title": "E-E-A-T", "isrc": "QTAJG2629414" },
+      { "number": 8, "title": "Ten Blue Links", "isrc": "QTAJG2629415" },
+      { "number": 9, "title": "Schema", "isrc": "QTAJG2629416" },
+      { "number": 10, "title": "Entity (Know My Name)", "isrc": "QTAJG2629417" },
+      { "number": 11, "title": "King of AEO (Yard Mix)", "isrc": "QTAJG2629418" },
+      { "number": 12, "title": "Near Me", "isrc": "QTAJG2629419" },
+      { "number": 13, "title": "AI Overviews", "isrc": "QTAJG2629420" },
+      { "number": 14, "title": "Double Check It", "isrc": "QTAJG2629421" },
+      { "number": 15, "title": "Give Them Their Flowers", "isrc": "QTAJG2629422" }
+    ]
+  },
+  "interactive_game": {
+    "name": "King of AEO Competition",
+    "creator": "Chris Narine"
+  }
+}
